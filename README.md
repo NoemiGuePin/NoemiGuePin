@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hola, soy Noemi 👋
 
-<!--
-**NoemiGuePin/NoemiGuePin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrolladora backend Java con más de 3 años de experiencia profesional en aplicaciones de administración electrónica. Trabajo principalmente con **Java**, **Spring Boot** y bases de datos relacionales, desarrollando y manteniendo APIs REST e integraciones entre servicios.
 
-Here are some ideas to get you started:
+De forma autónoma he profundizado en arquitectura de microservicios, mensajería asíncrona con RabbitMQ y contenerización con Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tecnologías
+
+**Backend** · Java · Spring Boot · Spring Cloud · Spring Security · OAuth2 · JWT · RabbitMQ · Java EE  
+**Bases de datos** · PostgreSQL · MySQL · Oracle · JPA · Flyway  
+**Frontend** · React · JavaScript · HTML · CSS  
+**Testing** · JUnit 5 · Mockito · MockMvc · Testcontainers  
+**Herramientas** · Docker · Jenkins · Git · Swagger
+
+---
+
+### 🔧 Proyectos
+
+#### [Incident Management System](https://github.com/NoemiGuePin/incident-management-system)
+`Java` `Spring Boot` `React` `RabbitMQ` `PostgreSQL` `Docker`
+
+Sistema fullstack de gestión de incidencias con arquitectura de microservicios (6 servicios independientes). Mensajería asíncrona con RabbitMQ incluyendo Dead Letter Queue y reintentos exponenciales. JWT empaquetado como librería interna compartida. Migraciones con Flyway. Suite de tests en tres niveles: unitarios (JUnit + Mockito), capa HTTP (MockMvc) e integración (Testcontainers).
+
+#### [Travel Microservices](https://github.com/NoemiGuePin/travel-microservices)
+`Java` `Spring Boot` `Spring Cloud` `Docker`
+
+Proyecto de aprendizaje sobre comunicación entre microservicios: API Gateway, descubrimiento de servicios con Eureka y Spring Security como OAuth2 Resource Server con JWTs emitidos por Keycloak.
+
+---
+
+### 📫 Contacto
+
+[Portfolio](https://noemi-guerrero.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/noem%C3%AD-guerrero-pintado-77b9091b5/) · noemi.guer.pint@gmail.com
