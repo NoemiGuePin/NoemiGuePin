@@ -18,6 +18,11 @@ De forma autónoma he profundizado en arquitectura de microservicios, mensajerí
 
 ### 🔧 Proyectos
 
+#### [Wishly App](https://github.com/NoemiGuePin/wishly-app)
+`React Native` `TypeScript` `Supabase`
+
+Aplicación móvil para crear y compartir listas de deseos entre usuarios. Incluye autenticación con Google, gestión de amigos, listas públicas y privadas, sistema de reservas de regalos y notificaciones in-app y push. El código fuente permanece privado mientras la aplicación se encuentra en proceso de publicación en Google Play.
+
 #### [Incident Management System](https://github.com/NoemiGuePin/incident-management-system)
 `Java` `Spring Boot` `React` `RabbitMQ` `PostgreSQL` `Docker`
 
@@ -29,6 +34,7 @@ Sistema fullstack de gestión de incidencias con arquitectura de microservicios 
 Proyecto de aprendizaje sobre comunicación entre microservicios: API Gateway, descubrimiento de servicios con Eureka y Spring Security como OAuth2 Resource Server con JWTs emitidos por Keycloak.
 
 ---
+
 
 ### 📫 Contacto
 
